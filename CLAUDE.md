@@ -42,7 +42,7 @@ Jednosouborová aplikace, vanilla JS/HTML/CSS. `build.py` vloží do `app.js`:
 | `vlast.js` | kurz Vlastivěda (VL_TOPICS, 7 témat): stát, demokracie, symboly, obyvatelé, svátky, kultura, umění |
 | `angl.js` | kurz Angličtina: have / have got (EN_TOPICS, 7 témat: kladně, zkratky, zápor, otázky, krátké odpovědi, have + do/does, směs), mnemotechnické pomůcky (`mnem`), tabulky tvarů s 🔊 (anglické TTS, `sayEn`) |
 | `leaen.js` | Lea: anglická slovíčka po sluchu (EN_WORDS: zvířata, jídlo, věci, barvy, čísla, tělo) – zazní slovo anglicky, vybírá ze 3 obrázků |
-| `coloring2.js` | Bea: „útulné omalovánky“ (vlastní kresby, tenké čáry `fine`): balíčky pack_winter, pack_sweets, pack_cute po 4 obrázcích, 30 ⭐; nesmí kopírovat cizí omalovánky (např. Coco Wyo) |
+| `coloring2.js` | Bea: „útulné omalovánky“ (vlastní kresby, tenké čáry `fine`): 12 obrázků zdarma jen pro Beu (`only:['bea']`); nesmí kopírovat cizí omalovánky (např. Coco Wyo) |
 | `engine.js` | `COURSES` (geo, prir, vlast, angl), mistrovství: ≥5/6 napoprvé = hvězda, 3 hvězdy na téma, závěrečný test (`exam:true` → „Zkušební písemka“); pokrok v `kids/{kid}/courses/{cid}/{tid}` |
 | `rewards.js` | odměny od rodičů (`rewards`, `claims`), album samolepek (6 sérií × 12), obchod `vShop2`, záloha/obnova dat (JSON) |
 | `pet.js` | mazlíček (tamagoči) – 100 ⭐, typy, krmení, šatník, domeček, růst z bodů za úkoly, noční spánek |
