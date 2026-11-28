@@ -178,6 +178,9 @@ const ITEMS=[
   {id:'mandala8',icon:'🌼',name:'Mandala na 8 stran',desc:'Nejbohatší mandala s osmi stranami.',needs:'mandala6'},
   {id:'pack_space',icon:'🚀',name:'Vybarvovánky: Vesmír',desc:'Raketa a planeta s prstýnkem.'},
   {id:'pack_animals',icon:'🐱',name:'Vybarvovánky: Zvířátka',desc:'Kočička a motýlek.'},
+  {id:'pack_winter',icon:'☕',name:'Útulné omalovánky: Zima',desc:'Hrnek kakaa, sněhulák, liška v čepici a perníková chaloupka.',for:['bea'],price:30},
+  {id:'pack_sweets',icon:'🧁',name:'Útulné omalovánky: Sladká kavárna',desc:'Dort, zmrzlina, donut a muffin.',for:['bea'],price:30},
+  {id:'pack_cute',icon:'🐼',name:'Útulné omalovánky: Roztomilá zvířátka',desc:'Panda, sovička, zajíček a želvička.',for:['bea'],price:30},
   {id:'game_tetris',icon:'🧱',name:'Hra: Tetris',desc:'Skládej kostky do řad.'},
   {id:'game_cars',icon:'🏎️',name:'Hra: Autíčka',desc:'Uhýbej autům na silnici.'},
   {id:'game_build',icon:'🏗️',name:'Hra: Stavitel',desc:'Postav co nejvyšší věž.'},
@@ -390,7 +393,7 @@ function vMirror(){
 }
 function vColorPick(){
   const k=V.kid;
-  return `${topbar('Vybarvovánky')}<div class="pics">${Object.keys(PICS).map(id=>{const p=PICS[id],lock=p.pack&&!has(k,p.pack);
+  return `${topbar('Vybarvovánky')}<div class="pics">${Object.keys(PICS).filter(id=>!PICS[id].pack||itemsFor(k).some(i=>i.id===PICS[id].pack)).map(id=>{const p=PICS[id],lock=p.pack&&!has(k,p.pack);
     return `<button class="picbtn" data-act="${lock?'lockedItem':'pickPic'}" data-id="${id}" data-item="${p.pack||''}">${picSvg(id)}<span>${esc(p.name)}</span>${lock?`<span class="lockov"><b>🔒</b>${S.settings.prices[k][p.pack]} ⭐</span>`:''}</button>`}).join('')}</div>`;
 }
 function vColor(){

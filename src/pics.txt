@@ -65,6 +65,6 @@ const PICS={
     <path class="ln" d="M144 68 q-14 -30 -34 -36 M156 68 q14 -30 34 -36"/>
     <circle data-r cx="108" cy="32" r="6"/><circle data-r cx="192" cy="32" r="6"/>`}
 };
-const COLORS=['#FF5C93','#FF8A3D','#FFC22E','#FFE66B','#9BE15D','#1FBF92','#4FB6FF','#3D6BFF','#8E6BFF','#C77DFF','#8B5A3C','#9AA0B4','#FFFFFF'];
-const picSvg=(id,cls='pic')=>`<svg class="${cls}" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">${PICS[id].svg}</svg>`;
+const COLORS=['#FF5C93','#FF8A3D','#FFC22E','#FFE66B','#9BE15D','#1FBF92','#4FB6FF','#3D6BFF','#8E6BFF','#C77DFF','#8B5A3C','#9AA0B4','#FFFFFF','#FFC9DE','#FFE0B8','#F6D3B0','#D9F2C4','#C7E9FF','#E3D6FF','#E0402A','#2B2350'];
+const picSvg=(id,cls='pic')=>`<svg class="${cls}${PICS[id].fine?' fine':''}" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">${PICS[id].svg}</svg>`;
 
